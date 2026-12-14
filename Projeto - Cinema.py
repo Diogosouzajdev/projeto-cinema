@@ -10,7 +10,11 @@ print('3 - Toy Story')
 print('4 - Invocação do Mal')
 print('-' *30)
 while True:
-    filme = int( (input('Qual filme deseja assistir? ')))
+    try:
+        filme = int( (input('Qual filme deseja assistir? ')))
+    except ValueError:
+        print('Digite apenas números ')
+        continue
     if filme == 1:
         print('Filme: Interestelar'
           '\nGênero: Ficção'
@@ -36,8 +40,8 @@ while True:
           '\nClassificação 14 anos')
 
     else:
-     print('Opção invalida')
-     continue
+      print('Opção invalida')
+      continue
     break
 
 
